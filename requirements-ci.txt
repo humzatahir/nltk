@@ -1,5 +1,5 @@
 click
-gensim>=4.0.0
+gensim>=4.4.0
 markdown-it-py
 matplotlib
 mdit-plain
